@@ -23,18 +23,14 @@ const staticRoutes: {
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = siteConfig.siteUrl.replace(/\/$/, "");
-  const lastModified = new Date();
-
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
     url: `${base}${route.path}`,
-    lastModified,
     changeFrequency: route.changeFrequency,
     priority: route.priority,
   }));
 
   const neighborhoodEntries: MetadataRoute.Sitemap = neighborhoods.map((n) => ({
     url: `${base}/neighborhoods/${n.slug}`,
-    lastModified,
     changeFrequency: "weekly" as const,
     priority: 0.8,
   }));
