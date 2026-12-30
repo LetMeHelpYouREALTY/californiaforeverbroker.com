@@ -49,7 +49,7 @@ export default function AboutPage() {
         ))}
       </section>
 
-      <section className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3">
+      <section className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
         {agentStory.stats.map(({ label, value }) => (
           <div
             key={label}

@@ -98,7 +98,7 @@ export default function Home() {
       </section>
 
       <section className="border-b border-rose bg-pearl px-4 py-10">
-        <div className="mx-auto grid max-w-6xl grid-cols-2 gap-4 md:grid-cols-3">
+        <div className="mx-auto grid max-w-6xl grid-cols-2 gap-4 md:grid-cols-4">
           {agentStory.stats.map(({ label, value }) => (
             <div key={label}>
               <p className="text-2xl font-bold text-espresso">{value}</p>
