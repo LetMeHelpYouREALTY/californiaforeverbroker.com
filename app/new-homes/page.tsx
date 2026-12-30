@@ -57,7 +57,7 @@ const builders = [
     name: "Pulte & Del Webb",
     summary:
       "Pulte: multiple Las Vegas communities; rate and closing cost incentives vary—confirm with Pulte Mortgage. Del Webb at Lake Las Vegas: new 55+ community, 461 single-story homes (1,500–2,800 sq ft). First new Del Webb in the Las Vegas market in over a decade.",
-    bestFor: "Del Webb: 55+ active adult buyers. Pulte: move-up, families, USAA members (design credit).",
+    bestFor: "Del Webb: 55+ active adult buyers. Pulte: move-up buyers, larger floor plans, USAA members (design credit).",
   },
   {
     name: "Toll Brothers",

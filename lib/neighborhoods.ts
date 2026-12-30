@@ -18,7 +18,7 @@ export const neighborhoods = [
     name: "Green Valley",
     priceFrom: "$520K",
     description:
-      "Established Henderson neighborhood with mature landscaping, The District shopping, and 215 Beltway access. Listings from $520K.",
+      "Henderson neighborhood with mature landscaping, The District shopping, and 215 Beltway access. Listings from $520K.",
   },
   {
     slug: "the-ridges",
